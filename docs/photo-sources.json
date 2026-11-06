@@ -1,0 +1,242 @@
+[
+  {
+    "query": "earbuds",
+    "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/black-and-gray-bluetooth-earbuds-YwJGDLKOE48",
+    "author": "TheRegisti",
+    "description": "black and gray bluetooth earbuds",
+    "license": "https://unsplash.com/license",
+    "itemId": "1",
+    "local": "/images/items/1.jpg"
+  },
+  {
+    "query": "wallet",
+    "image": "https://images.unsplash.com/photo-1579014134953-1580d7f123f3?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/black-leather-wallet-8WO2s6Yr0Ok",
+    "author": "Emil Kalibradov",
+    "description": "black leather wallet",
+    "license": "https://unsplash.com/license",
+    "itemId": "2",
+    "local": "/images/items/2.jpg"
+  },
+  {
+    "query": "reusable-water-bottle",
+    "image": "https://images.unsplash.com/photo-1605714312496-01e90cb509cc?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/white-bottle-on-white-table-Aej5gA11eHQ",
+    "author": "Vanesa Giaconi",
+    "description": "white bottle on white table",
+    "license": "https://unsplash.com/license",
+    "itemId": "3",
+    "local": "/images/items/3.jpg"
+  },
+  {
+    "query": "umbrella",
+    "image": "https://images.unsplash.com/photo-1541697183324-e15d407c91cf?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/floating-black-umbrella-bljj8PxJF74",
+    "author": "Taylor Wright",
+    "description": "floating black umbrella",
+    "license": "https://unsplash.com/license",
+    "itemId": "4",
+    "local": "/images/items/4.jpg"
+  },
+  {
+    "query": "notebook",
+    "image": "https://images.unsplash.com/photo-1620275765334-4ed948bb4502?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/black-pen-on-white-notebook-Hx-4TbpsoIw",
+    "author": "Justin Morgan",
+    "description": "black pen on white notebook",
+    "license": "https://unsplash.com/license",
+    "itemId": "5",
+    "local": "/images/items/5.jpg"
+  },
+  {
+    "query": "tote-bag",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/beige-eco-bag-1Pgq9ZpIatI",
+    "author": "Kelly Sikkema",
+    "description": "beige eco bag",
+    "license": "https://unsplash.com/license",
+    "itemId": "6",
+    "local": "/images/items/6.jpg"
+  },
+  {
+    "query": "wallet",
+    "image": "https://images.unsplash.com/photo-1624538000860-24716b9050f2?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/brown-leather-bifold-wallet-on-white-table-LBKDJI8Ernw",
+    "author": "suraj kumar",
+    "description": "brown leather bifold wallet on white table",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-01",
+    "local": "/images/items/campus-extra-01.jpg"
+  },
+  {
+    "query": "earbuds",
+    "image": "https://images.unsplash.com/photo-1606841837239-c5a1a4a07af7?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/white-apple-airpods-charging-case-Mc5EwlPC3zA",
+    "author": "John M. Smit",
+    "description": "white apple airpods charging case",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-02",
+    "local": "/images/items/campus-extra-02.jpg"
+  },
+  {
+    "query": "tote-bag",
+    "image": "https://images.unsplash.com/photo-1578237493287-8d4d2b03591a?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/black-leather-tote-bag-TK-rrTgYqzo",
+    "author": "Tereza Rubá",
+    "description": "black leather tote bag",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-03",
+    "local": "/images/items/campus-extra-03.jpg"
+  },
+  {
+    "query": "umbrella",
+    "image": "https://images.unsplash.com/photo-1523772721666-22ad3c3b6f90?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/pink-umbrella-mODxn7mOzms",
+    "author": "Erik Witsoe",
+    "description": "pink umbrella",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-04",
+    "local": "/images/items/campus-extra-04.jpg"
+  },
+  {
+    "query": "notebook",
+    "image": "https://images.unsplash.com/photo-1612367980327-7454a7276aa7?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/white-spiral-notebook-on-brown-wooden-table-2q_frVRXWfQ",
+    "author": "Kelly Sikkema",
+    "description": "white spiral notebook on brown wooden table",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-05",
+    "local": "/images/items/campus-extra-05.jpg"
+  },
+  {
+    "query": "reusable-water-bottle",
+    "image": "https://images.unsplash.com/photo-1568395216634-ab1b1e848751?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/blue-tumbler-csQEHjxz8VU",
+    "author": "Steinar Engeland",
+    "description": "blue tumbler",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-06",
+    "local": "/images/items/campus-extra-06.jpg"
+  },
+  {
+    "query": "wallet",
+    "image": "https://images.unsplash.com/photo-1614330316567-11d8e572db16?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/person-holding-brown-leather-card-wallet-wL8sz3Graj4",
+    "author": "Emil Kalibradov",
+    "description": "person holding brown leather card wallet",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-07",
+    "local": "/images/items/campus-extra-07.jpg"
+  },
+  {
+    "query": "hoodie-product",
+    "image": "https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/white-hoodie-and-distressed-jeans-kJXGTOY1wLQ",
+    "author": "Mediamodifier",
+    "description": "A white hoodie and distressed light blue jeans hanging on a rope",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-08",
+    "local": "/images/items/campus-extra-08.jpg"
+  },
+  {
+    "query": "earbuds",
+    "image": "https://images.unsplash.com/photo-1606741965326-cb990ae01bb2?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/white-apple-earpods-with-case-mru38VH7tII",
+    "author": "insung yoon",
+    "description": "white apple earpods with case",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-09",
+    "local": "/images/items/campus-extra-09.jpg"
+  },
+  {
+    "query": "tote-bag",
+    "image": "https://images.unsplash.com/photo-1574365569389-a10d488ca3fb?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/white-reusable-bag-on-gray-surface-smTDI-z1rlY",
+    "author": "Brando Makes Branding",
+    "description": "white reusable bag on gray surface",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-10",
+    "local": "/images/items/campus-extra-10.jpg"
+  },
+  {
+    "query": "umbrella",
+    "image": "https://images.unsplash.com/photo-1611511450282-af4421e9e05d?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/raindrops-on-clear-umbrella-CZf2ApUZcoA",
+    "author": "Aleksandra Boguslawska",
+    "description": "Raindrops on a clear umbrella with a blurred green forest background",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-11",
+    "local": "/images/items/campus-extra-11.jpg"
+  },
+  {
+    "query": "notebook",
+    "image": "https://images.unsplash.com/photo-1501618669935-18b6ecb13d6d?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/black-and-silver-retractable-pen-on-blank-book-3ym6i13Y9LU",
+    "author": "Mike Tinnion",
+    "description": "black and silver retractable pen on blank book",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-12",
+    "local": "/images/items/campus-extra-12.jpg"
+  },
+  {
+    "query": "reusable-water-bottle",
+    "image": "https://images.unsplash.com/photo-1544003484-3cd181d17917?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/black-mizu-stainless-steel-tumbler-dGIEMeN2MV8",
+    "author": "Karl Köhler",
+    "description": "black Mizu stainless steel tumbler",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-13",
+    "local": "/images/items/campus-extra-13.jpg"
+  },
+  {
+    "query": "wallet",
+    "image": "https://images.unsplash.com/photo-1614330315526-166f2d71e544?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/brown-leather-bifold-wallet-on-gray-concrete-floor-Zf80cYcxSFA",
+    "author": "Emil Kalibradov",
+    "description": "brown leather bifold wallet on gray concrete floor",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-14",
+    "local": "/images/items/campus-extra-14.jpg"
+  },
+  {
+    "query": "tote-bag",
+    "image": "https://images.unsplash.com/photo-1632942480766-9cee148c4ee8?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/a-white-bag-hanging-on-a-white-door-AFCo5H6rFEE",
+    "author": "Brando Makes Branding",
+    "description": "a white bag hanging on a white door",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-15",
+    "local": "/images/items/campus-extra-15.jpg"
+  },
+  {
+    "query": "reusable-water-bottle",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/green-bottle-on-white-table-reEySFadyJQ",
+    "author": "Joan Tran",
+    "description": "green bottle on white table",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-16",
+    "local": "/images/items/campus-extra-16.jpg"
+  },
+  {
+    "query": "hoodie-product",
+    "image": "https://images.unsplash.com/photo-1655141559697-f927ed68170c?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/a-black-jacket-with-a-zipper-SbHt5T4C1Ys",
+    "author": "Submersible Tees",
+    "description": "a black jacket with a zipper",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-17",
+    "local": "/images/items/campus-extra-17.jpg"
+  },
+  {
+    "query": "wallet",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=max&w=900&q=82",
+    "source": "https://unsplash.com/photos/brown-wooden-box-on-white-surface-oIlix2slmsI",
+    "author": "Ethan Rougon",
+    "description": "brown wooden box on white surface",
+    "license": "https://unsplash.com/license",
+    "itemId": "campus-extra-18",
+    "local": "/images/items/campus-extra-18.jpg"
+  }
+]

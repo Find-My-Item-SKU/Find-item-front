@@ -1,0 +1,233 @@
+.school-map-panel {
+  min-width: 0;
+  background: #fff;
+}
+.school-map-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 18px;
+  border-bottom: 1px solid #e6eaf1;
+  gap: 12px;
+}
+.school-map-toolbar .actions {
+  margin: 0;
+}
+.school-map-toolbar .actions span {
+  font-size: 14px;
+  color: #78859b;
+}
+.school-map-scroll {
+  overflow: auto;
+  background: #eef3f7;
+  max-height: 780px;
+}
+.school-map-canvas {
+  position: relative;
+  overflow: clip;
+  aspect-ratio: 1548/1212;
+  min-width: 560px;
+}
+.school-map-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  position: absolute;
+  inset: 0;
+}
+.school-marker {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 34px;
+  border: 2px solid white;
+  border-radius: 50% 50% 50% 5px;
+  box-shadow: 0 2px 7px #263f7050;
+  background: #4876ef;
+  color: white;
+  z-index: 2;
+}
+.school-marker.lost {
+  background: #e45164;
+}
+.school-marker > span {
+  display: none;
+  position: absolute;
+  left: 50%;
+  bottom: 42px;
+  transform: translateX(-50%);
+  width: 180px;
+  background: white;
+  border: 1px solid #d8e0eb;
+  box-shadow: 0 4px 12px #253c7020;
+  border-radius: 8px;
+  color: #263850;
+  padding: 10px;
+  font-size: 13px;
+}
+.school-marker small {
+  display: block;
+  color: #7b889d;
+  font-size: 11px;
+  margin-top: 5px;
+}
+.school-marker:hover,
+.school-marker:focus {
+  z-index: 10;
+}
+.school-marker:hover > span,
+.school-marker:focus > span {
+  display: block;
+}
+.school-map-empty {
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 28px;
+  color: #71859e;
+}
+.school-map-empty h3 {
+  margin: 20px 0 8px;
+}
+.school-map-empty p {
+  font-size: 15px;
+}
+.school-map-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+}
+.school-map-bottom .map-legend {
+  position: static;
+  padding: 0;
+  font-size: 14px;
+}
+.map-upload {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  max-width: 280px;
+}
+.map-upload input {
+  padding: 8px;
+  font-size: 12px;
+}
+.map-caption {
+  font-size: 12px;
+  color: #8793a5;
+  padding: 0 18px 15px;
+  margin: 0;
+}
+.map-layout {
+  align-items: start;
+}
+.map-results {
+  max-height: 900px;
+}
+
+.school-marker.storage {
+  background: #309976;
+}
+
+/* Center each marker on its building. Group items instead of random offsets. */
+.school-marker {
+  transform: translate(-50%, -50%);
+}
+.school-marker-group {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+.school-marker-group > .school-marker {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 42px;
+  height: 34px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  padding: 0;
+}
+.school-marker b {
+  font-size: 12px;
+}
+.school-marker.mixed {
+  background: #7854bc;
+}
+.building-items {
+  box-sizing: border-box;
+  position: absolute;
+  top: 24px;
+  left: -125px;
+  width: 280px;
+  max-height: 310px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 12px;
+  background: white;
+  border: 1px solid #d7e1f0;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px #20375930;
+}
+.building-items-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #304665;
+}
+.building-items-heading button {
+  background: transparent;
+  font-size: 24px;
+  color: #607189;
+  padding: 0 8px;
+}
+.building-items > a {
+  display: block;
+  padding: 12px 2px;
+  border-top: 1px solid #e9eef5;
+  margin-top: 8px;
+}
+.building-items > a strong {
+  display: block;
+  margin: 6px 0;
+  color: #304665;
+  font-size: 14px;
+}
+.building-items > a small {
+  display: block;
+  color: #63748c;
+  font-size: 13px;
+}
+
+/* Keep the entire storage symbol inside narrow buildings at every map zoom. */
+.school-map-canvas {
+  container-type: inline-size;
+}
+.school-marker.storage {
+  width: clamp(16px, 2.7cqw, 30px);
+  height: clamp(16px, 2.7cqw, 30px);
+  border-radius: 6px;
+  transform: translate(-50%, -50%);
+  border-width: 1px;
+}
+.school-marker.storage > svg {
+  width: 70%;
+  height: 70%;
+}
+
+/* Leave a 6px gap beside the storage icon, including when the map is zoomed. */
+.school-marker-group.beside-storage {
+  margin-left: calc(-21px - clamp(8px, 1.35cqw, 15px) - 6px);
+}
