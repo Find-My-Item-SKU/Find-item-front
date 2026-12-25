@@ -1,0 +1,2 @@
+#include "Generated.xcconfig"
+ARCHS[sdk=iphonesimulator*] = arm64
